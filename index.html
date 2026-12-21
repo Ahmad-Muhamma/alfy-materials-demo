@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>شركة الألفي | خامات الكاوتشوك والبلاستيك</title>
-<meta name="description" content="عينة تصور لموقع شركة الألفي لخامات الكاوتشوك والبلاستيك: كتالوج خامات بالصور، مساعد اختيار، وسلة طلب عرض سعر واحدة.">
+<meta name="description" content="عينة تصور لموقع شركة الألفي لخامات الكاوتشوك والبلاستيك: كتالوج خامات بصور كبيرة، وطلب عرض سعر واتساب بضغطة واحدة تحت كل خامة.">
 <style>
 :root{--bg:#0c1118;--bg2:#111927;--card:#16202f;--card2:#1b2839;--line:#26364c;--txt:#eef3f9;--mut:#9fb0c3;--amb:#f5a623;--amb2:#ffbe45;--grn:#25d366;--rad:18px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -64,7 +64,26 @@ h2.title{font-size:clamp(25px,4vw,38px);font-weight:900;margin:6px 0 10px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);overflow:hidden;display:flex;flex-direction:column;transition:.2s}
 .card:hover{transform:translateY(-4px);border-color:#3a5070}
-.card .ph{height:185px;overflow:hidden;position:relative}
+.card .ph{height:255px;overflow:hidden;position:relative;cursor:zoom-in;background:#0a0f16}
+.card .ph img{transition:transform .35s}.card:hover .ph img{transform:scale(1.06)}
+.zoomhint{position:absolute;bottom:12px;inset-inline-end:12px;background:rgba(10,15,22,.85);color:#fff;font-size:12px;font-weight:700;padding:4px 11px;border-radius:999px;border:1px solid var(--line)}
+.btn-wa{background:linear-gradient(135deg,#2ee06f,#1eb856);color:#04240f;width:100%;justify-content:center;font-size:16px;padding:14px 12px;box-shadow:0 6px 18px rgba(37,211,102,.25)}
+.btn-wa:hover{transform:translateY(-2px)}
+.acts2{display:flex;gap:9px}.acts2 .btn{flex:1;justify-content:center;padding:9px 6px;font-size:13px}
+#waFloat{position:fixed;bottom:20px;left:20px;z-index:85;background:#25d366;color:#04240f;border:0;cursor:pointer;font-family:inherit;font-weight:900;font-size:15px;border-radius:999px;padding:14px 20px;display:flex;align-items:center;gap:9px;box-shadow:0 10px 28px rgba(0,0,0,.45)}
+#waFloat:hover{transform:translateY(-2px)}
+#waFloat svg{width:24px;height:24px;fill:#04240f}
+.quick{background:linear-gradient(135deg,#14261a,#101825);border:1px solid #245c38;border-radius:22px;padding:30px}
+.quickgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;align-items:end}
+.quick label{display:block;font-size:14px;color:var(--mut);margin-bottom:6px}
+.quick select,.quick input{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:12px;color:var(--txt);padding:14px;font-family:inherit;font-size:15px}
+.quick select:focus,.quick input:focus{outline:2px solid var(--grn)}
+@media(max-width:760px){.quickgrid{grid-template-columns:1fr}.card .ph{height:280px}#waFloat{bottom:16px;left:14px;padding:13px 17px}}
+.lightbox{position:fixed;inset:0;z-index:110;display:none;background:rgba(3,6,10,.94);padding:22px}
+.lightbox.open{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+.lightbox img{max-width:min(94vw,760px);max-height:82vh;border-radius:16px;object-fit:contain}
+.lightbox .cap{color:#fff;font-weight:800;font-size:18px;text-align:center}
+.lightbox .x{position:absolute;top:18px;left:18px;margin:0}
 .card .ph img{width:100%;height:100%;object-fit:cover}
 .card .abbr{position:absolute;top:12px;inset-inline-start:12px;background:rgba(10,15,22,.85);color:var(--amb2);font-weight:900;font-size:13px;padding:4px 12px;border-radius:999px;border:1px solid var(--amb)}
 .card .bd{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
@@ -73,7 +92,7 @@ h2.title{font-size:clamp(25px,4vw,38px);font-weight:900;margin:6px 0 10px}
 .card p{font-size:14px;color:var(--mut);flex:1}
 .specs{display:flex;gap:6px;flex-wrap:wrap}
 .specs span{font-size:12px;background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:#c7d3e2}
-.card .acts{display:flex;gap:9px;margin-top:6px}
+.card .acts{display:flex;flex-direction:column;gap:9px;margin-top:8px}
 .card .acts .btn{flex:1;justify-content:center;padding:10px 8px;font-size:14px}
 .empty{display:none;text-align:center;color:var(--mut);padding:44px 0}
 .assist{background:linear-gradient(135deg,#182639,#101825);border:1px solid var(--line);border-radius:22px;padding:30px}
@@ -101,7 +120,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);font-siz
 .scrim{position:absolute;inset:0;background:rgba(4,7,11,.72)}
 .sheet{position:absolute;inset-inline:0;bottom:0;top:6%;max-width:760px;margin:auto;background:var(--bg2);border:1px solid var(--line);border-radius:22px 22px 0 0;overflow:auto;padding:0 0 30px}
 @media(min-width:820px){.sheet{bottom:5%;border-radius:22px}}
-.sheet .ph{height:260px}.sheet .ph img{width:100%;height:100%;object-fit:cover}
+.sheet .ph{height:340px;cursor:zoom-in}.sheet .ph img{width:100%;height:100%;object-fit:cover}
 .sheet .in{padding:22px 26px}
 .x{position:sticky;top:14px;float:left;margin:14px;background:rgba(10,15,22,.85);color:#fff;border:1px solid var(--line);width:40px;height:40px;border-radius:50%;font-size:18px;cursor:pointer;z-index:2}
 table.spec{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
@@ -120,7 +139,7 @@ table.spec td:first-child{color:var(--mut);width:38%}
 .toast.show{display:block}
 .reveal{opacity:0;transform:translateY(18px);transition:.6s}
 .reveal.in{opacity:1;transform:none}
-@media(max-width:860px){nav.main{display:none}#burger{display:block}.hbar .btn-amb{display:none}section{padding:46px 0}}
+@media(max-width:860px){nav.main{display:none}#burger{display:block}.hbar .btn-amb{display:none}section{padding:46px 0}body{padding-bottom:84px}.cartbtn{padding:9px 12px;font-size:13px}.logo{font-size:16px}.grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}}
 </style>
 </head>
 <body>
@@ -142,15 +161,15 @@ table.spec td:first-child{color:var(--mut);width:38%}
 
 <section class="hero" id="home"><div class="wrap">
 <div class="kicker">خامات كاوتشوك وبلاستيك للمصانع والورش</div>
-<h1>كل خامتك في مكان واحد،<br><span class="hl">وطلب عرض سعر واحد</span> لكل احتياجاتك</h1>
-<p class="lead">تصفّح فئات الكاوتشوك والبلاستيك والماستر باتش والإضافات بالصور، اختر أكتر من خامة في سلة واحدة، وابعت طلبك مرتبًا بالكميات والمواصفات — بدل رسائل متفرقة لكل خامة.</p>
+<h1>كل خامتك في مكان واحد،<br><span class="hl">واطلب عرض سعرك بضغطة واحدة</span></h1>
+<p class="lead">شوف صور الخامات كبيرة وواضحة، واضغط زر «اطلب عرض سعر واتساب» تحت أي خامة — الرسالة بتتكتب جاهزة باسمها، وانت بس تبعتها.</p>
 <div class="cta">
-<a class="btn btn-amb" href="#catalog">تصفّح كتالوج الخامات</a>
+<a class="btn btn-grn" href="#quickorder" style="font-size:16px;padding:14px 24px">اطلب عرض سعر دلوقتي</a><a class="btn btn-amb" href="#catalog">تصفّح كتالوج الخامات</a>
 <a class="btn btn-ghost" href="#assistant">مش عارف تختار؟ جرّب مساعد الاختيار</a>
 </div>
 <div class="herostats">
 <div class="hstat"><b>12 فئة</b><span>خامات معروضة بالصور في العينة</span></div>
-<div class="hstat"><b>طلب واحد</b><span>لأكتر من خامة في رسالة واحدة</span></div>
+<div class="hstat"><b>ضغطة واحدة</b><span>طلب واتساب جاهز تحت كل خامة</span></div>
 <div class="hstat"><b>سعر على مواصفاتك</b><span>حسب الدرجة والكمية المطلوبة</span></div>
 </div>
 </div></section>
@@ -164,13 +183,27 @@ table.spec td:first-child{color:var(--mut);width:38%}
 
 <section class="alt" id="catalog"><div class="wrap">
 <div class="kicker">كتالوج الخامات</div>
-<h2 class="title">اختار الخامة، وشوف تفاصيلها، وضيفها لطلبك</h2>
-<p class="sub">ابحث بالاسم أو الاستخدام، أو صفّي حسب الفئة. كل خامة لها صورة وصفحة تفاصيل بالاستخدامات والمواصفات التوضيحية.</p>
+<h2 class="title">اختار الخامة واضغط «اطلب عرض سعر واتساب»</h2>
+<p class="sub">صور كبيرة لكل خامة — اضغط على الصورة تكبر أكتر. الطلب بضغطة واحدة من غير نماذج طويلة، ولو محتاج أكتر من خامة فيه سلة طلب اختيارية.</p>
 <div class="toolbar"><div class="search"><input id="searchInput" type="search" placeholder="ابحث: كاوتشوك، PVC، ماستر باتش، جوانات، كابلات..."></div></div>
 <div class="filters" id="filters"></div>
 <div class="count" id="resultCount"></div>
 <div class="grid" id="catalogGrid"></div>
 <div class="empty" id="emptyState">مفيش خامة مطابقة لبحثك. جرّب كلمة تانية أو <button class="chip" id="resetFilters" type="button">اعرض كل الخامات</button></div>
+</div></section>
+
+<section id="quickorder"><div class="wrap">
+<div class="quick">
+<div class="kicker" style="color:var(--grn)">طلب سريع</div>
+<h2 class="title">اطلب عرض سعرك في ثواني</h2>
+<p class="sub" style="margin-bottom:20px">اختار الخامة والكمية واسمك، واضغط الزر — رسالة واتساب جاهزة على طول.</p>
+<div class="quickgrid">
+<div><label for="qMat">الخامة</label><select id="qMat"></select></div>
+<div><label for="qQty">الكمية</label><input id="qQty" inputmode="decimal" placeholder="مثال: 5 طن"></div>
+<div><label for="qName">اسمك</label><input id="qName" placeholder="اسم حضرتك"></div>
+</div>
+<button class="btn btn-wa" id="qBtn" type="button" style="margin-top:18px">اطلب عرض سعر واتساب</button>
+</div>
 </div></section>
 
 <section id="assistant"><div class="wrap">
@@ -204,13 +237,12 @@ table.spec td:first-child{color:var(--mut);width:38%}
 
 <section class="alt" id="steps"><div class="wrap">
 <div class="kicker">عرض وطلب</div>
-<h2 class="title">اطلب عرض سعرك في أربع خطوات</h2>
-<p class="sub">من غير ما تبعت رسالة لكل خامة لوحدها.</p>
+<h2 class="title">اطلب عرض سعرك في 3 خطوات بس</h2>
+<p class="sub">من غير نماذج طويلة ولا رسائل متفرقة.</p>
 <div class="steps">
-<div class="step reveal"><div class="n">1</div><b>اختار الخامات</b><p>من الكتالوج أو بمساعدة مساعد الاختيار، وضيف أكتر من خامة لسلة الطلب.</p></div>
-<div class="step reveal"><div class="n">2</div><b>حدّد الكمية والمواصفات</b><p>الكمية والوحدة وأي مواصفة مهمة لمنتجك لكل خامة.</p></div>
-<div class="step reveal"><div class="n">3</div><b>ابعت طلبًا واحدًا</b><p>رسالة واتساب واحدة مرتبة بكل الخامات والكميات.</p></div>
-<div class="step reveal"><div class="n">4</div><b>استلم عرض السعر</b><p>رد منظم بالسعر حسب الدرجة والكمية، وتكملوا الاتفاق على طول.</p></div>
+<div class="step reveal"><div class="n">1</div><b>شوف صورة الخامة</b><p>من الكتالوج بصور كبيرة، واضغط الصورة لو عايز تكبرها.</p></div>
+<div class="step reveal"><div class="n">2</div><b>اضغط زر واتساب</b><p>تحت أي خامة، أو من قسم الطلب السريع فوق.</p></div>
+<div class="step reveal"><div class="n">3</div><b>ابعت واستلم العرض</b><p>الرسالة مكتوبة جاهزة باسم الخامة، وبيوصلك عرض السعر على مواصفاتك.</p></div>
 </div>
 </div></section>
 
@@ -245,7 +277,7 @@ table.spec td:first-child{color:var(--mut);width:38%}
 <div class="contactgrid">
 <div class="cbox"><b>📱 واتساب الشركة</b><br><span>يُضاف الرقم الرسمي لطلبات عرض السعر</span></div>
 <div class="cbox"><b>📍 عنوان الشركة</b><br><span>يُضاف العنوان الرسمي ومواعيد العمل</span></div>
-<div class="cbox"><b>🧾 طلب عرض سعر</b><br><span>جهّز سلة طلبك من الكتالوج وابعتها في رسالة واحدة</span><br><br><button class="btn btn-amb" id="openCart2" type="button">افتح سلة الطلب</button></div>
+<div class="cbox"><b>🧾 طلب عرض سعر</b><br><span>بضغطة واحدة من تحت أي خامة، أو من الطلب السريع. ولو محتاج أكتر من خامة، سلة الطلب موجودة كخيار إضافي.</span><br><br><a class="btn btn-grn" href="#quickorder">اطلب بسرعة</a> <button class="btn btn-ghost" id="openCart2" type="button">سلة الطلب</button></div>
 </div>
 </div></section>
 
@@ -273,12 +305,15 @@ table.spec td:first-child{color:var(--mut);width:38%}
 <p style="color:var(--mut);font-size:13px;margin-top:12px">زر الواتساب بيفتح على رقم الشركة الرسمي بعد تثبيته عند الإطلاق؛ لحد وقتها انسخ الرسالة وابعتها بنفسك.</p>
 </aside></div>
 
+<button id="waFloat" type="button" aria-label="اطلب عرض سعر واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>اطلب واتساب</button>
+<div class="lightbox" id="lightbox"><button class="x" id="lbClose" type="button">✕</button><img id="lbImg" alt=""><div class="cap" id="lbCap"></div><button class="btn btn-grn" id="lbWa" type="button" style="font-size:16px;padding:13px 26px">اطلب عرض سعر واتساب</button></div>
+
 <div class="toast" id="toast"></div>
 
 <script>
 (function(){
 "use strict";
-var WHATSAPP_NUMBER=""; /* يُثبّت رقم الشركة الرسمي هنا عند الإطلاق */
+var WHATSAPP_NUMBER="2010XXXXXXXX"; /* ← رقم واتساب شركة الألفي الرسمي يتحط هنا بس (بصيغة دولية من غير +)، وكل أزرار الطلب هتشتغل عليه على طول */
 var CATEGORIES=[{id:"all",label:"كل الخامات"},{id:"rubber",label:"كاوتشوك"},{id:"plastic",label:"بلاستيك"},{id:"master",label:"ماستر باتش وألوان"},{id:"additive",label:"إضافات"}];
 var CAT_LABEL={rubber:"كاوتشوك",plastic:"بلاستيك",master:"ماستر باتش وألوان",additive:"إضافات"};
 var MATERIALS=[
@@ -306,7 +341,12 @@ var SECTORS=[
 function $(id){return document.getElementById(id)}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 var state={cat:"all",q:"",cart:{}};
-function toast(msg){var t=$("toast");t.textContent=msg;t.classList.add("show");setTimeout(function(){t.classList.remove("show")},2600)}
+function toast(msg){var t=$("toast");t.textContent=msg;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove("show")},4200)}
+function waReady(){return /^\d{10,15}$/.test(WHATSAPP_NUMBER)}
+function copyMsg(msg,done){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done,function(){toast("انسخ الرسالة يدويًا: "+msg)})}else{toast(msg)}}
+function sendWhatsApp(msg){if(waReady()){window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(msg),"_blank")}else{copyMsg(msg,function(){toast("رقم واتساب الشركة هيتثبت عند الإطلاق — نسخنا لك رسالة الطلب جاهزة، الصقها وابعتها ✓")})}}
+function matById(id){return MATERIALS.filter(function(x){return x.id===id})[0]}
+function orderOne(id,extra){var m=matById(id);var msg="السلام عليكم، بطلب عرض سعر لخامة: "+m.name+" ("+m.abbr+") من شركة الألفي."+(extra?"\n"+extra:"")+"\nمنتظر عرض السعر، شكرًا لحضراتكم.";sendWhatsApp(msg)}
 /* sectors */
 $("sectorGrid").innerHTML=SECTORS.map(function(s,i){return '<div class="sector reveal" data-sector="'+i+'"><div class="ic">'+s.ic+'</div><b>'+s.name+'</b><span>'+s.desc+'</span></div>'}).join("");
 document.querySelectorAll("[data-sector]").forEach(function(el){el.addEventListener("click",function(){var s=SECTORS[+el.dataset.sector];state.cat=s.cat;state.q=s.q;$("searchInput").value=s.q;renderFilters();renderCatalog();document.getElementById("catalog").scrollIntoView({behavior:"smooth"})})});
@@ -318,15 +358,19 @@ function renderCatalog(){var list=MATERIALS.filter(matches);
 $("resultCount").textContent="عرض "+list.length+" من "+MATERIALS.length+" فئة خامة";
 $("emptyState").style.display=list.length?"none":"block";
 $("catalogGrid").innerHTML=list.map(function(m){var inCart=!!state.cart[m.id];
-return '<article class="card"><div class="ph"><img src="'+m.img+'" alt="'+esc(m.name)+'"><span class="abbr">'+m.abbr+'</span></div><div class="bd"><span class="cat">'+CAT_LABEL[m.cat]+'</span><h3>'+m.name+'</h3><p>'+m.use+'</p><div class="specs">'+m.specs.map(function(s){return "<span>"+s[1]+"</span>"}).join("")+'</div><div class="acts"><button type="button" class="btn btn-ghost" data-detail="'+m.id+'">التفاصيل</button><button type="button" class="btn '+(inCart?"btn-ghost":"btn-amb")+'" data-add="'+m.id+'">'+(inCart?"✓ في سلة الطلب":"أضف للطلب")+'</button></div></div></article>'}).join("");
+return '<article class="card"><div class="ph" data-zoom="'+m.id+'" title="اضغط لتكبير الصورة"><img src="'+m.img+'" alt="'+esc(m.name)+'" loading="lazy"><span class="abbr">'+m.abbr+'</span><span class="zoomhint">🔍 كبّر الصورة</span></div><div class="bd"><span class="cat">'+CAT_LABEL[m.cat]+'</span><h3>'+m.name+'</h3><p>'+m.use+'</p><div class="specs">'+m.specs.map(function(s){return "<span>"+s[1]+"</span>"}).join("")+'</div><div class="acts"><button type="button" class="btn btn-wa" data-wa="'+m.id+'">اطلب عرض سعر واتساب</button><div class="acts2"><button type="button" class="btn btn-ghost" data-detail="'+m.id+'">التفاصيل</button><button type="button" class="btn btn-ghost" data-add="'+m.id+'">'+(inCart?"✓ في السلة":"أضف للسلة")+'</button></div></div></div></article>'}).join("");
 document.querySelectorAll("[data-detail]").forEach(function(b){b.addEventListener("click",function(){openDetail(b.dataset.detail)})});
-document.querySelectorAll("[data-add]").forEach(function(b){b.addEventListener("click",function(){addToCart(b.dataset.add)})})}
+document.querySelectorAll("[data-add]").forEach(function(b){b.addEventListener("click",function(){addToCart(b.dataset.add)})});
+document.querySelectorAll("[data-wa]").forEach(function(b){b.addEventListener("click",function(){orderOne(b.dataset.wa)})});
+document.querySelectorAll("[data-zoom]").forEach(function(el){el.addEventListener("click",function(){openLightbox(el.dataset.zoom)})})}
 $("searchInput").addEventListener("input",function(e){state.q=e.target.value.trim();renderCatalog()});
 $("resetFilters").addEventListener("click",function(){state.cat="all";state.q="";$("searchInput").value="";renderFilters();renderCatalog()});
 /* detail */
 function openDetail(id){var m=MATERIALS.filter(function(x){return x.id===id})[0];if(!m)return;
-$("detailBody").innerHTML='<div class="ph"><img src="'+m.img+'" alt="'+esc(m.name)+'"></div><div class="in"><span class="cat" style="color:var(--amb);font-size:13px">'+CAT_LABEL[m.cat]+" • "+m.abbr+'</span><h2 style="font-size:27px;margin:4px 0">'+m.name+'</h2><p style="color:var(--mut)">'+m.use+'</p><h3 style="margin-top:18px">استخدامات شائعة</h3><ul style="margin:8px 18px;color:var(--mut)">'+m.uses.map(function(u){return "<li>"+u+"</li>"}).join("")+'</ul><h3 style="margin-top:16px">مواصفات توضيحية</h3><table class="spec">'+m.specs.map(function(s){return "<tr><td>"+s[0]+"</td><td>"+s[1]+"</td></tr>"}).join("")+'</table><p style="color:var(--mut);font-size:13px">الدرجات والمواصفات النهائية تُثبّت من بيانات الشركة الحقيقية عند الإطلاق.</p><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><button type="button" class="btn btn-amb" id="detailAdd" style="flex:1;justify-content:center">أضف لسلة طلب عرض السعر</button></div></div>';
+$("detailBody").innerHTML='<div class="ph" id="detailZoom" title="اضغط لتكبير الصورة"><img src="'+m.img+'" alt="'+esc(m.name)+'"></div><div class="in"><span class="cat" style="color:var(--amb);font-size:13px">'+CAT_LABEL[m.cat]+" • "+m.abbr+'</span><h2 style="font-size:27px;margin:4px 0">'+m.name+'</h2><p style="color:var(--mut)">'+m.use+'</p><h3 style="margin-top:18px">استخدامات شائعة</h3><ul style="margin:8px 18px;color:var(--mut)">'+m.uses.map(function(u){return "<li>"+u+"</li>"}).join("")+'</ul><h3 style="margin-top:16px">مواصفات توضيحية</h3><table class="spec">'+m.specs.map(function(s){return "<tr><td>"+s[0]+"</td><td>"+s[1]+"</td></tr>"}).join("")+'</table><p style="color:var(--mut);font-size:13px">الدرجات والمواصفات النهائية تُثبّت من بيانات الشركة الحقيقية عند الإطلاق.</p><div style="margin-top:18px"><button type="button" class="btn btn-wa" id="detailWa">اطلب عرض سعر واتساب</button><button type="button" class="btn btn-ghost" id="detailAdd" style="width:100%;justify-content:center;margin-top:9px">أضف لسلة الطلب (لأكتر من خامة)</button></div></div>';
 $("detailModal").classList.add("open");
+$("detailWa").addEventListener("click",function(){orderOne(id)});
+$("detailZoom").addEventListener("click",function(){openLightbox(id)});
 $("detailAdd").addEventListener("click",function(){addToCart(id);$("detailModal").classList.remove("open");openCart()})}
 document.querySelectorAll("[data-close]").forEach(function(el){el.addEventListener("click",function(){$(el.dataset.close==="detail"?"detailModal":"cartWrap").classList.remove("open")})});
 /* cart */
@@ -359,9 +403,7 @@ $("openCart").addEventListener("click",openCart);
 $("openCart2").addEventListener("click",openCart);
 $("copyBtn").addEventListener("click",function(){var msg=buildMsg();if(!msg){toast("ضيف خامة للسلة الأول");return}
 if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(function(){toast("اتنسخت الرسالة ✓ ابعتها واتساب للشركة")},function(){toast("انسخ الرسالة من المعاينة يدويًا")})}else{toast("انسخ الرسالة من المعاينة يدويًا")}});
-$("waBtn").addEventListener("click",function(){var msg=buildMsg();if(!msg){toast("ضيف خامة للسلة الأول");return}
-if(!WHATSAPP_NUMBER){toast("رقم واتساب الشركة هيتثبت عند الإطلاق — انسخ الرسالة دلوقتي");return}
-window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(msg),"_blank")});
+$("waBtn").addEventListener("click",function(){var msg=buildMsg();if(!msg){toast("ضيف خامة للسلة الأول");return}sendWhatsApp(msg)});
 /* assistant */
 var answers={};
 document.querySelectorAll(".opts").forEach(function(group){group.querySelectorAll(".opt").forEach(function(b){b.addEventListener("click",function(){group.querySelectorAll(".opt").forEach(function(x){x.classList.remove("on")});b.classList.add("on");answers[group.dataset.q]=b.dataset.v})})});
@@ -382,7 +424,8 @@ var rule=null;for(var i=0;i<RULES.length;i++){if(RULES[i].when(answers)){rule=RU
 if(!rule)rule={id:"epdm",why:"فئة متعددة الاستخدامات بمقاومة كويسة للجو والحرارة، ونقطة بداية آمنة لحد ما تحدد مواصفاتك بالضبط."};
 var m=MATERIALS.filter(function(x){return x.id===rule.id})[0];
 var box=$("assistResult");box.style.display="block";
-box.innerHTML='<b style="font-size:18px">الترشيح الأقرب: '+m.name+' ('+m.abbr+')</b><p style="color:var(--mut);margin:8px 0 14px">'+rule.why+'</p><div style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" class="btn btn-amb" id="assistAdd">أضفها لسلة الطلب</button><button type="button" class="btn btn-ghost" id="assistDetail">شوف تفاصيلها</button></div><p style="color:var(--mut);font-size:13px;margin-top:12px">ترشيح مبدئي من العينة؛ الدرجة النهائية تتأكد مع الشركة حسب منتجك وطريقة تشغيلك.</p>';
+box.innerHTML='<b style="font-size:18px">الترشيح الأقرب: '+m.name+' ('+m.abbr+')</b><p style="color:var(--mut);margin:8px 0 14px">'+rule.why+'</p><button type="button" class="btn btn-wa" id="assistWa">اطلب عرض سعر واتساب</button><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:9px"><button type="button" class="btn btn-ghost" id="assistAdd">أضفها للسلة</button><button type="button" class="btn btn-ghost" id="assistDetail">شوف تفاصيلها</button></div><p style="color:var(--mut);font-size:13px;margin-top:12px">ترشيح مبدئي من العينة؛ الدرجة النهائية تتأكد مع الشركة حسب منتجك وطريقة تشغيلك.</p>';
+$("assistWa").addEventListener("click",function(){orderOne(m.id)});
 $("assistAdd").addEventListener("click",function(){addToCart(m.id);openCart()});
 $("assistDetail").addEventListener("click",function(){openDetail(m.id)});
 box.scrollIntoView({behavior:"smooth",block:"center"})});
@@ -391,6 +434,19 @@ $("burger").addEventListener("click",function(){$("mobileNav").classList.toggle(
 document.querySelectorAll("#mobileNav a").forEach(function(a){a.addEventListener("click",function(){$("mobileNav").classList.remove("open")})});
 if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add("in")})},{threshold:.12});
 document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)})}else{document.querySelectorAll(".reveal").forEach(function(el){el.classList.add("in")})}
+/* lightbox */
+var lbId=null;
+function openLightbox(id){var m=matById(id);if(!m)return;lbId=id;$("lbImg").src=m.img;$("lbImg").alt=m.name;$("lbCap").textContent=m.name+" ("+m.abbr+")";$("lightbox").classList.add("open")}
+function closeLightbox(){$("lightbox").classList.remove("open")}
+$("lbClose").addEventListener("click",closeLightbox);
+$("lightbox").addEventListener("click",function(e){if(e.target===this)closeLightbox()});
+$("lbWa").addEventListener("click",function(){if(lbId)orderOne(lbId)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){closeLightbox();$("detailModal").classList.remove("open");$("cartWrap").classList.remove("open")}});
+/* quick order */
+$("qMat").innerHTML=MATERIALS.map(function(m){return '<option value="'+m.id+'">'+m.name+' ('+m.abbr+')</option>'}).join("");
+$("qBtn").addEventListener("click",function(){var extra="";var q=$("qQty").value.trim(),n=$("qName").value.trim();if(q)extra+="الكمية: "+q;if(n)extra+=(extra?"\n":"")+"الاسم: "+n;orderOne($("qMat").value,extra)});
+/* floating whatsapp */
+$("waFloat").addEventListener("click",function(){sendWhatsApp("السلام عليكم، بطلب عرض سعر خامات من شركة الألفي. ممكن تفاصيل الأسعار والدرجات المتاحة؟")});
 renderFilters();renderCatalog();syncCart();
 })();
 </script>
